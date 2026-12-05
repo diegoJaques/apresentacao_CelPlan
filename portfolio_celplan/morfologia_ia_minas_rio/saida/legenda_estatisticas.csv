@@ -1,0 +1,9 @@
+codigo,classe,area_km2,pct,altura_media_m,altura_p90_m
+1,Água / lagoa de rejeitos,2.78,2.9,0.0,0.0
+2,Mineração / solo exposto,17.9,18.8,0.0,0.0
+3,Estrutura industrial alta (>=12 m),0.04,0.0,25.7,49.0
+4,Edificação baixa (<12 m),0.09,0.1,7.1,10.0
+5,Floresta alta (>=12 m),5.94,6.2,13.9,16.4
+6,Mata média (5-12 m),24.67,25.9,8.3,11.0
+7,"Arbustiva / cerrado (1,5-5 m)",14.48,15.2,3.2,4.6
+8,"Campo / pastagem (<1,5 m)",29.3,30.8,0.2,0.9
