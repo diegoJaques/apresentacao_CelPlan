@@ -1,0 +1,53 @@
+{
+ "centro_denso_paulista": {
+  "tiles": [
+   "MDS_color_3314-243.laz"
+  ]
+ },
+ "centro_historico_se": {
+  "tiles": [
+   "MDS_color_3314-224.laz"
+  ]
+ },
+ "residencial_baixo_vila_prudente": {
+  "tiles": [
+   "MDS_color_3325-212.laz"
+  ]
+ },
+ "favela_paraisopolis": {
+  "tiles": [
+   "MDS_color_3315-361.laz"
+  ]
+ },
+ "vegetacao_parque_estado": {
+  "tiles": [
+   "MDS_color_3341-143.laz",
+   "MDS_color_3332-264.laz"
+  ]
+ },
+ "ferrovia_rodovia_lapa": {
+  "tiles": [
+   "MDS_color_3311-253.laz"
+  ]
+ },
+ "residencial_casas_jaguare": {
+  "tiles": [
+   "MDS_color_3313-111.laz"
+  ]
+ },
+ "rodovia_ferrovia_marginal_pinheiros": {
+  "tiles": [
+   "MDS_color_3311-344.laz"
+  ]
+ },
+ "industrial_logistico_ceagesp": {
+  "tiles": [
+   "MDS_color_3311-351.laz"
+  ]
+ },
+ "misto_torres_novas_leopoldina": {
+  "tiles": [
+   "MDS_color_3311-324.laz"
+  ]
+ }
+}
