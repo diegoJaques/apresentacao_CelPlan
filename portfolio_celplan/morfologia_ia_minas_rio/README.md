@@ -32,3 +32,19 @@ sem LiDAR e sem levantamento em campo. Área: 7 × 13,6 km em Conceição do Mat
 pip install rasterio pystac-client pyproj numpy scipy shapely matplotlib requests
 python3 gerar_morfologia.py --lat -20.12 --lon -43.95 --oeste 3000 --leste 3000 --sul 3000 --norte 3000 --saida saida_nova
 ```
+
+## Pacote para o CelPlanner (`pacote_celplanner_minas_rio.zip`)
+Gerado por `python3 exportar_celplanner.py` (a partir de `saida/`). O formato nativo do CelPlanner é
+proprietário; o pacote usa os formatos de intercâmbio que os conversores de RF aceitam, já no esquema
+do CelPlanner (**altura por pixel**, não tabela por classe):
+
+| Pasta | Conteúdo | Tipo |
+|---|---|---|
+| `topografia/` | terreno (m) | int16, nodata -9999 |
+| `morfologia/` | código da classe + `menu.txt` (código → nome) | uint8, nodata 0 |
+| `altura_morfologia/` | altura do objeto acima do solo (m) | int16 |
+
+Cada camada sai em BIL + `.hdr`/`.prj`/`.blw`, ESRI ASCII Grid (`.asc`) e GeoTIFF, com `index.txt`
+(`arquivo x_min x_max y_min y_max resolução`). Projeção **SIRGAS 2000 / UTM 23S (EPSG:31983)**,
+grade 5 m, 1400 × 2720 pixels, canto inferior esquerdo 663411 / 7902694.
+`tabela_classes.csv` sugere a equivalência com classes de RF; ajustar ao esquema do projeto.
